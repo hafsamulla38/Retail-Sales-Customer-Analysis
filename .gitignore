@@ -1,0 +1,19 @@
+# Exclude raw and processed datasets
+/data/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment and secret files
+.env
+.venv/
+venv/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
